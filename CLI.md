@@ -1,6 +1,4 @@
-## CLI
-
-### List
+## List
 
 `fileb help ls`
 
@@ -10,7 +8,7 @@
 | `fileb ls gs://bucket/folder` |    Lists folder of GS bucket     |
 
 
-### Copy
+## Copy
 `fileb help cp`
 
 
@@ -19,7 +17,7 @@
 |      `fileb cp ~/example.txt ~/folder`      | Copy local file example.txt to local folder |
 | `fileb cp ~/example.txt gs://bucket/folder` |    Lists "folder" of GS bucket "bucket"     |
 
-### Move
+## Move
 `fileb help mv`
 
 |                   Example                   |                 Description                 |
@@ -27,7 +25,7 @@
 |      `fileb cp ~/example.txt ~/folder`      | Copy local file example.txt to local folder |
 | `fileb cp ~/example.txt gs://bucket/folder` |   Lists "folder" from GS bucket "bucket"    |
 
-### Remove
+## Remove
 `fileb help rm`
 
 |             Example              |               Description               |
@@ -35,7 +33,7 @@
 |     `fileb rm ~/example.txt`     |      Remove local file example.txt      |
 | `fileb rm -r gs://bucket/folder` | Remove "folder" from GS bucket "bucket" |
 
-### Make Dir
+## Make Dir
 `fileb help mkdir`
 |             Example              |          Description           |
 | :------------------------------: | :----------------------------: |
